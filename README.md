@@ -6,14 +6,21 @@ Ward-Beck Systems sub-assembly SA14-121. A circuit-board assembly used inside mo
 
 [M435](https://wardbecksystems.github.io/WBSps.ca/PAGES/M435.html) · [MP1](https://wardbecksystems.github.io/WBSps.ca/PAGES/MP1.html)
 
-## Drawings (in the module and console repos)
+## Variants
 
-- [1994 - M435 - 14-121-02-001 - METER AMPLIFIER SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M435/1994%20-%20M435%20-%2014-121-02-001%20-%20METER%20AMPLIFIER%20SCHEMATIC.jpg)
-- [1994 - M435 - 14-121-06-001 - METER AMPLIFIER COMPONENT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M435/1994%20-%20M435%20-%2014-121-06-001%20-%20METER%20AMPLIFIER%20COMPONENT.jpg)
-- [19xx - 14-121-02-001.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M435/19xx%20-%2014-121-02-001.jpg)
-- [19xx - 14-121-02-001 - SA14-121 VU METER AMPLIFIER SCHEMATIC - ISS 4.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-121-02-001%20-%20SA14-121%20VU%20METER%20AMPLIFIER%20SCHEMATIC%20-%20ISS%204.jpg)
-- [19xx - 14-121-02-001 - SA14-121 VU METER AMPLIFIER SCHEMATIC - ISS 5.jpg](https://wardbecksystems.github.io/WBSps.ca/PHOTOS/Drawings/19xx%20-%2014-121-02-001%20-%20SA14-121%20VU%20METER%20AMPLIFIER%20SCHEMATIC%20-%20ISS%205.jpg)
-- [1992 - MP1 - 14-121-02-001 - SUPPLY COMMON COM CAL.jpg](https://wardbecksystems.github.io/WBSps.ca/Products/METERING/MP1/1992%20-%20MP1%20-%2014-121-02-001%20-%20SUPPLY%20COMMON%20COM%20CAL.jpg)
+Drawing numbers read `14-121-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
+
+| Variant | Drawing numbers | Used in |
+|---|---|---|
+| SA14-121 | 14-121-02-001 (schematic) · 14-121-06-001 (component layout) | M435 |
+
+### SA14-121
+
+- [1994 - M435 - 14-121-02-001 - METER AMPLIFIER SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M435-VU-Meter/blob/HEAD/SCHEMATICS/1994%20-%20M435%20-%2014-121-02-001%20-%20METER%20AMPLIFIER%20SCHEMATIC.jpg) · `MODULES.METER.M435-VU-Meter`
+- MP1-MP2-MP3-MP4 - P036 - B14-121-02-001 R.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- [1994 - M435 - 14-121-06-001 - METER AMPLIFIER COMPONENT.jpg](https://github.com/WardBeckSystems/MODULES.METER.M435-VU-Meter/blob/HEAD/SCHEMATICS/1994%20-%20M435%20-%2014-121-06-001%20-%20METER%20AMPLIFIER%20COMPONENT.jpg) · `MODULES.METER.M435-VU-Meter`
+- MP1-MP2-MP3-MP4 - P037 - B14-121-06-001 L.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- MP1-MP2-MP3-MP4 - P037 - B14-121-06-001 R.jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
