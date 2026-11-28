@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-121. A circuit-board assembly used inside mo
 
 [M435](https://wardbecksystems.github.io/WBSps.ca/PAGES/M435.html) · [MP1](https://wardbecksystems.github.io/WBSps.ca/PAGES/MP1.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1994 - M435 - 14-121-02-001 - METER AMPLIFIER SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/METER/M435/1994%20-%20M435%20-%2014-121-02-001%20-%20METER%20AMPLIFIER%20SCHEMATIC.jpg)
